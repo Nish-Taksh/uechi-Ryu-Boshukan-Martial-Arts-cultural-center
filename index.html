@@ -11,92 +11,38 @@
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
 body{line-height:1.6;background:#fff;color:#222;}
 
-header{
-background:linear-gradient(135deg,#b30000,#ffcc00);
-color:#fff;text-align:center;padding:20px;
-}
+header{background:linear-gradient(135deg,#b30000,#ffcc00);color:#fff;text-align:center;padding:20px;}
 
-nav{
-display:flex;justify-content:center;gap:20px;
-background:#111;padding:12px;flex-wrap:wrap;
-}
-
-nav a{color:#fff;text-decoration:none;}
+nav{display:flex;justify-content:center;gap:20px;background:#111;padding:12px;flex-wrap:wrap;position:sticky;top:0;z-index:1000;}
+nav a{color:#fff;text-decoration:none;font-weight:500;}
 nav a:hover{color:#ffcc00;}
 
-.hero{
-height:90vh;
-background:url('https://images.unsplash.com/photo-1549719386-74dfcbf7dbed') center/cover no-repeat;
-display:flex;align-items:center;justify-content:center;
-color:#fff;text-align:center;
-}
-
-.hero h1{
-background:rgba(0,0,0,0.6);
-padding:25px;border-radius:10px;
-font-size:3rem;
-animation:fadeIn 2s ease-in;
-}
-
-@keyframes fadeIn{
-from{opacity:0;transform:translateY(20px);}
-to{opacity:1;transform:translateY(0);}
-}
+.hero{height:90vh;background:url('https://images.unsplash.com/photo-1549719386-74dfcbf7dbed') center/cover no-repeat;display:flex;align-items:center;justify-content:center;color:#fff;text-align:center;}
+.hero h1{background:rgba(0,0,0,0.6);padding:25px;border-radius:10px;font-size:3rem;}
 
 section{padding:60px 20px;}
 .container{max-width:1100px;margin:auto;}
 
-.grid{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:20px;
-}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;}
 
-.card{
-background:#f4f4f4;
-padding:20px;border-radius:12px;
-text-align:center;
-transition:0.3s;
-}
+.card{background:#f4f4f4;padding:20px;border-radius:12px;text-align:center;transition:0.3s;}
+.card:hover{transform:translateY(-10px);box-shadow:0 10px 20px rgba(0,0,0,0.2);}
 
-.card:hover{
-transform:translateY(-10px);
-box-shadow:0 10px 20px rgba(0,0,0,0.2);
-}
-
-.btn{
-display:inline-block;margin-top:15px;
-padding:12px 25px;background:#b30000;
-color:#fff;text-decoration:none;border-radius:6px;
-}
-
+.btn{display:inline-block;margin-top:15px;padding:12px 25px;background:#b30000;color:#fff;text-decoration:none;border-radius:6px;}
 .btn:hover{background:#ffcc00;color:#000;}
 
-.gallery img{
-width:100%;
-border-radius:10px;
-}
+.gallery img{width:100%;border-radius:10px;height:200px;object-fit:cover;}
 
-form input, form textarea{
-width:100%;
-padding:10px;margin:10px 0;
-border:1px solid #ccc;border-radius:5px;
-}
+form input, form textarea{width:100%;padding:12px;margin:10px 0;border:1px solid #ccc;border-radius:5px;}
 
-footer{
-background:#111;color:#fff;
-text-align:center;padding:25px;
-}
+footer{background:#111;color:#fff;text-align:center;padding:25px;}
 
-/* WhatsApp floating button */
-.whatsapp{
-position:fixed;
-bottom:20px;right:20px;
-background:#25D366;color:#fff;
-padding:15px;border-radius:50%;
-font-size:20px;
-text-decoration:none;
-}
+.whatsapp{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;padding:15px;border-radius:50%;font-size:20px;text-decoration:none;}
+
+/* Pricing */
+.pricing{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;}
+.price-card{background:#fff;border:2px solid #b30000;padding:20px;border-radius:10px;text-align:center;}
+
 </style>
 </head>
 
@@ -111,38 +57,39 @@ text-decoration:none;
 <a href="#about">About</a>
 <a href="#programs">Programs</a>
 <a href="#gallery">Gallery</a>
+<a href="#pricing">Fees</a>
 <a href="#admission">Admission</a>
 <a href="#contact">Contact</a>
 </nav>
 
 <section class="hero">
-<h1>Transform Your Life Through Martial Arts</h1>
+<h1>Join Chennai's Leading Martial Arts Academy</h1>
 </section>
 
 <section id="about">
 <div class="container">
 <h2>About Us</h2>
-<p>Led by SHIHAN CV. NISHOK, our academy in Chennai focuses on discipline, self-defence, and character building through traditional karate and cultural arts.</p>
+<p>Led by SHIHAN CV. NISHOK, we focus on discipline, confidence, and real self-defense training for all age groups.</p>
 </div>
 </section>
 
 <section id="programs">
 <div class="container">
-<h2>Our Programs</h2>
+<h2>Programs</h2>
 <div class="grid">
-<div class="card">Karate (Traditional & Sports)</div>
+<div class="card">Karate</div>
 <div class="card">Kobudo</div>
-<div class="card">Yoga & Fitness</div>
-<div class="card">Silambam & Kalari</div>
-<div class="card">Dance</div>
-<div class="card">Japanese Language</div>
+<div class="card">Fitness</div>
+<div class="card">Silambam</div>
+<div class="card">Yoga</div>
+<div class="card">Kids Training</div>
 </div>
 </div>
 </section>
 
 <section id="gallery">
 <div class="container">
-<h2>Gallery</h2>
+<h2>Training Gallery</h2>
 <div class="grid gallery">
 <img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e">
 <img src="https://images.unsplash.com/photo-1552072092-7f9b8d63efcb">
@@ -151,13 +98,24 @@ text-decoration:none;
 </div>
 </section>
 
+<section id="pricing">
+<div class="container">
+<h2>Fees Structure</h2>
+<div class="pricing">
+<div class="price-card">Basic Plan<br>₹1000/month</div>
+<div class="price-card">Advanced Plan<br>₹1500/month</div>
+<div class="price-card">Professional Plan<br>₹2000/month</div>
+</div>
+</div>
+</section>
+
 <section id="admission">
 <div class="container">
-<h2>Admission Form</h2>
-<form>
-<input type="text" placeholder="Student Name" required>
-<input type="tel" placeholder="Phone Number" required>
-<textarea placeholder="Message"></textarea>
+<h2>Quick Admission</h2>
+<form onsubmit="sendWhatsApp(event)">
+<input type="text" id="name" placeholder="Student Name" required>
+<input type="tel" id="phone" placeholder="Phone Number" required>
+<textarea id="msg" placeholder="Message"></textarea>
 <button class="btn">Submit</button>
 </form>
 </div>
@@ -171,7 +129,7 @@ text-decoration:none;
 
 <iframe src="https://maps.google.com/maps?q=chennai&t=&z=13&ie=UTF8&iwloc=&output=embed" width="100%" height="300"></iframe>
 
-<a class="btn" href="https://wa.me/919790851131">Join via WhatsApp</a>
+<a class="btn" href="https://wa.me/919790851131">Chat on WhatsApp</a>
 </div>
 </section>
 
@@ -180,6 +138,17 @@ text-decoration:none;
 <footer>
 <p>© 2026 Boshukan Arts & Cultural Academy</p>
 </footer>
+
+<script>
+function sendWhatsApp(e){
+ e.preventDefault();
+ var name=document.getElementById('name').value;
+ var phone=document.getElementById('phone').value;
+ var msg=document.getElementById('msg').value;
+ var url="https://wa.me/919790851131?text=New Admission:%0AName:"+name+"%0APhone:"+phone+"%0AMessage:"+msg;
+ window.open(url,'_blank');
+}
+</script>
 
 </body>
 </html>
